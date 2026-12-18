@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
   "version": "0.2.2",
-  "releaseNotes": "补货监控 0.2.2 正式版：修复京东商品请求偶发跳转 trade.m.jd.com 时的有界备用入口与商品级退避；只有匹配商品和有效库存解析成功才更新状态，空壳响应不会覆盖结果。下载后解压到新的程序目录即可，原有数据保留。蓝奏云文件夹提取码：afgs。ZIP SHA-256：08dc97e33d6a3fe7af9a4e5c91b51896406d1d9378cda086779028812a751e5e。",
+  "releaseNotes": "补货监控 0.2.2 正式版：修复京东商品请求偶发跳转 trade.m.jd.com 时的有界备用入口与商品级退避；只有匹配商品和有效库存解析成功才更新状态，空壳响应不会覆盖结果。下载后解压到新的程序目录即可，原有数据保留。蓝奏云文件夹提取码：afgs。ZIP SHA-256：bbeb8a1656e71db36829963f692de31cc8269c064216e05330d1063708fafc41。",
   "downloadUrl": "https://wwaqf.lanzout.com/b037cxcire"
 }
